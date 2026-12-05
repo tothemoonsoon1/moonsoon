@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:54:27.222Z",
+  "generatedAt": "2026-12-05T11:12:15.183Z",
   "skulls": [
     {
       "num": 542,
@@ -435,10 +435,10 @@
       ],
       "neverTraded": false,
       "listed": true,
-      "listPrice": 138.06,
+      "listPrice": 95.58,
       "image": "https://madlads.s3.us-west-2.amazonaws.com/images/1792.png",
       "meUrl": "https://magiceden.io/item-details/HmfpmjsYGnBfY6qpSHZbU28aiWYP34t5VB78HQLougtx",
-      "syncedAt": 1796414067222,
+      "syncedAt": 1796469135183,
       "listMarket": "me"
     },
     {

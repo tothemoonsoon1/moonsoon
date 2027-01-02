@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T07:11:54.876Z",
+  "generatedAt": "2027-01-02T14:49:30.777Z",
   "skulls": [
     {
       "num": 542,
@@ -2285,12 +2285,12 @@
         }
       ],
       "neverTraded": false,
-      "listed": true,
-      "listPrice": 100.9962,
+      "listed": false,
+      "listPrice": null,
       "image": "https://madlads.s3.us-west-2.amazonaws.com/images/7592.png",
       "meUrl": "https://magiceden.io/item-details/7fCC6TzAV58svkfKxzX1sPAvQAD6gKQpaDjbFSbSGo2f",
-      "syncedAt": 1798873914876,
-      "listMarket": "tensor"
+      "syncedAt": 1798901370777,
+      "listMarket": null
     },
     {
       "num": 7720,
